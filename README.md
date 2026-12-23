@@ -62,6 +62,7 @@ Apps focused on logging time across projects, clients, or tasks.
 
 ## Mobile-First
 
+- **[Boxing Timer & Combo Caller](https://z-ax.com/boxingtimer/)**: Round timer for boxing, MMA, HIIT, Tabata and EMOM with work, rest and preparation phases, bell sounds, and optional voice punch-combo callouts. Works offline, no account. Android, free with ads, optional Pro.
 - **[Forest](https://www.forestapp.cc)** — iOS and Android. Gamified focus with virtual tree planting.
 - **[Focus To-Do](https://www.focustodo.cn)** — iOS, Android, and Apple Watch. Task + Pomodoro hybrid.
 - **[iTimedIT](https://itimedit.com)** — iOS, Android, Mac, Windows, and watchOS companion app.
