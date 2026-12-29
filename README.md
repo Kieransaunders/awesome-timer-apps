@@ -42,6 +42,7 @@ Apps focused on logging time across projects, clients, or tasks.
 - **[Clockify](https://clockify.me)** — Free time tracker with unlimited users. Web, desktop, and mobile. Popular for agencies and freelancers.
 - **[Harvest](https://www.getharvest.com)** — Time tracking with invoicing and project budgeting. Widely used by agencies.
 - **[RescueTime](https://www.rescuetime.com)** — Automatic time tracking that runs in the background and categorises how you spend your time.
+- **[Timesheet: Work Hours](https://play.google.com/store/apps/details?id=com.play3rs.timesheet)**: Android work-hours tracker with multiple jobs, unpaid breaks, overtime rules, and CSV export. Freemium; PDF export is paid.
 
 ---
 
