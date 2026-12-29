@@ -66,6 +66,7 @@ Apps focused on logging time across projects, clients, or tasks.
 - **[Focus To-Do](https://www.focustodo.cn)** — iOS, Android, and Apple Watch. Task + Pomodoro hybrid.
 - **[iTimedIT](https://itimedit.com)** — iOS, Android, Mac, Windows, and watchOS companion app.
 - **[Llama Life](https://llamalife.co)** — ADHD-friendly task and timer app with a minimal, calm interface.
+- **[NoMo](https://nomoinc.co)** — Study timer for iPhone that blocks chosen apps during a session, with a 25-minute preset or count-up. Free, with optional Premium.
 
 ---
 
