@@ -31,6 +31,7 @@ Apps built around structured work intervals and break cycles.
 - **[Pomofocus](https://pomofocus.io)** — Clean, browser-based Pomodoro timer. No login required. Minimal and fast.
 - **[PomoDone](https://pomodoneapp.com)** — Pomodoro layer that sits on top of existing tools like Trello, Asana, and Todoist.
 - **[Reclaim.ai Pomodoro Timer](https://reclaim.ai/pomodoro-timer)** — Free Pomodoro timer from Reclaim, with optional AI calendar scheduling and Slack status sync.
+- **[Pomodoro Timer: Tomato Garden](https://play.google.com/store/apps/details?id=com.play3rs.pomodoro)** — Free Android Pomodoro timer with work and break cycles, tasks and a garden that grows as you focus.
 
 ---
 
